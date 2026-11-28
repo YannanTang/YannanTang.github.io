@@ -104,3 +104,11 @@ p { margin: 0 0 16px; }
   .post-list li { flex-direction: column; gap: 0; }
   .post-list time { flex: none; font-size: 0.85rem; }
 }
+
+.avatar {
+  display: block;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  margin-bottom: 24px;
+}

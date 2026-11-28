@@ -1,29 +1,30 @@
 <!DOCTYPE html>
-	<html>
-		<head>
-			<title>{{ page.title }}</title>
-			<!-- link to main stylesheet -->
-			<link rel="stylesheet" type="text/css" href="/css/main.css">
-		</head>
-		<body>
-			<nav>
-	    		<ul>
-	        		<li><a href="/">Home</a></li>
-		        	<li><a href="/about">About</a></li>
-	        		<li><a href="/blog">Blog</a></li>
-	        		<li><a href="/site_logs">Site Logs</a></li>
-	    		</ul>
-			</nav>
-			<div class="container">
-			
-			{{ content }}
-			
-			</div><!-- /.container -->
-			<footer>
-	    		<ul>
-	        		<li><a href="mailto:tang.yannan.stats@gmail.com">Email me</a></li>
-	        		<li><a href="https://github.com/YannanTang">My Github</a></li>
-				</ul>
-			</footer>
-		</body>
-	</html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}Yannan Tang{% else %}{{ page.title }} · Yannan Tang{% endif %}</title>
+  <meta name="description" content="Yannan Tang, PhD: biostatistician and builder.">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-name" href="/">Yannan Tang</a>
+    <nav>
+      <a href="/about/">About</a>
+      <a href="/blog/">Blog</a>
+      <a href="/site_logs/">Logs</a>
+    </nav>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <a href="mailto:tang.yannan.stats@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/yannan-tang/">LinkedIn</a>
+    <a href="https://github.com/YannanTang">GitHub</a>
+  </footer>
+</body>
+</html>

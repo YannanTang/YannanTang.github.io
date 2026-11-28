@@ -1,12 +1,20 @@
 ---
 layout: default
-title: Yannan Tang Home
+title: Home
 ---
-<div class="blurb">
-	<h1>Yannan Tang, PhD</h1>
-	<h2>Associate Director, Biostatistics at <a href="https://www.corcept.com" target="_blank">Corcept Therapeutics</a></h2>
-	<h2>VP of Technology at <a href="https://www.bbsw.org" target="_blank">BBSW</a></h2>
-	<p>Biostatistician working across early- and late-phase clinical trials in oncology, immunology, ophthalmology and metabolism.</p>
-	{% assign latest = site.posts | where: "type", "blog" | first %}
-	<p>Latest post: <a href="{{ latest.url }}">{{ latest.title }}</a> ({{ latest.date | date_to_string }})</p>
-</div><!-- /.blurb -->
+<section class="intro">
+  <h1>Yannan Tang, PhD</h1>
+  <p class="lede">Biostatistician who likes building things, from clinical trial designs to conference apps.</p>
+  <p>Associate Director, Biostatistics at <a href="https://www.corcept.com">Corcept Therapeutics</a>.<br>
+  VP of Technology at <a href="https://www.bbsw.org">BBSW</a>.</p>
+</section>
+
+<section>
+  <h2>Writing</h2>
+  {% assign blog_posts = site.posts | where: "type", "blog" %}
+  <ul class="post-list">
+    {% for post in blog_posts limit:3 %}
+    <li><time>{{ post.date | date: "%b %Y" }}</time><a href="{{ post.url }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+</section>

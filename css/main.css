@@ -60,7 +60,7 @@ h2 {
 p { margin: 0 0 16px; }
 
 .lede { font-size: 1.2rem; color: var(--text); }
-.intro p:not(.lede) { color: var(--muted); }
+.intro p:not(.lede):not(.bio) { color: var(--muted); }
 
 .post-list { list-style: none; padding: 0; margin: 0; }
 .post-list li {
